@@ -6,7 +6,7 @@ Write the funniest one-line excuse for being late, 160 characters at most.
 
 ## Entry
 
-> Sorry I'm late, my GPS kept saying 'recalculating' so confidently I assumed it had found me a better life and was taking the scenic route.
+> Sorry I'm late, my GPS kept saying 'recalculating' so confidently I assumed it had found me a better life and took the scenic route there.
 
 ## Run
 
