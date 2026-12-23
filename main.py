@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "My GPS kept 'recalculating' so confidently, I assumed it had found me a better life."
+ENTRY = "Sorry I'm late, my GPS kept saying 'recalculating' so confidently I assumed it had found me a better life and was taking the scenic route."
 
 def main():
     os.makedirs("/output", exist_ok=True)
